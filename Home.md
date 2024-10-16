@@ -1,5 +1,5 @@
 ---
-title: Home
+title: Home.md
 layout: template
 filename: Home.md
 --- 
