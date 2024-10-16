@@ -1,16 +1,4 @@
----
-title: Home.md
-layout: template
-filename: Home.md
---- 
-
-
 Welcome to the openforge-tutorials wiki!
-
-Go to [Reddit wiki](RedditWiki.md)
-
-Go to [Tile types](TileTypes.md)
-
 
 # OpenForge Resources
 ## How OpenForge Tiles work
@@ -21,7 +9,7 @@ Un 2013, I started OpenForge as a 3d printed alternative and complement to [Dwar
 
 OpenForge 2.0 came in 2016 which is when I introduced the bases. My first locking scheme was to use paperclip wire, and I promise you, it was a terrible idea and I lost a lot of blood. This is also when I started treating it as a real project and created the Patreon.
 
-In 2015-2018, some other producers entered the scene. Fat Dragon Games introduced Dragonlock in a kickstarter, Printable Scenery released their new OpenLock and DungeonWOrks did their kickstarter where they introduced Infinitylock. (Fun fact, if you look at the first [Dragonlock Kickstarter](https://www.kickstarter.com/projects/fatdragongames/dragonlocktm-28mm-scale-dungeon-gaming-terrain?ref=profile_created), their clips were nothing like what they are now.) OpenLock as it said in the name was open, and Printable Scenery reached out to me to see if I would be interested. I quickly took a license with them. As time went on, I engaged with the other two creators and decided to add support, mostly because of advocacy from people inside the OpenForge community.
+In 2015-2018, some other producers entered the scene. Fat Dragon Games introduced Dragonlock in a kickstarter, Printable Scenery released their new OpenLock and DungeonWorks did their kickstarter where they introduced Infinitylock. (Fun fact, if you look at the first [Dragonlock Kickstarter](https://www.kickstarter.com/projects/fatdragongames/dragonlocktm-28mm-scale-dungeon-gaming-terrain?ref=profile_created), their clips were nothing like what they are now.) OpenLock as it said in the name was open, and Printable Scenery reached out to me to see if I would be interested. I quickly took a license with them. As time went on, I engaged with the other two creators and decided to add support, mostly because of advocacy from people inside the OpenForge community.
 
 This brings us to today. There are a bunch of options for [bases](https://www.myminifactory.com/object/3d-print-openforge-wall-on-tile-bases-and-risers-192663) (read more about magnets below):
 

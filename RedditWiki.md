@@ -1,9 +1,3 @@
----
-title: Reddit Wiki
-layout: template
-filename: RedditWiki.md
---- 
-
 # OpenForge Resources
 ## How OpenForge Tiles work
 Bases, or "What's with OpenForge/OpenLock/DragonLock(Bite)/Infinitylock"
