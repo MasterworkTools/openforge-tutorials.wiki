@@ -8,7 +8,10 @@ filename: Home.md
 Welcome to the openforge-tutorials wiki!
 
 Go to [Reddit wiki](RedditWiki.md)
+
 Go to [Tile types](TileTypes.md)
+
+
 # OpenForge Resources
 ## How OpenForge Tiles work
 Bases, or "What's with OpenForge/OpenLock/DragonLock(Bite)/Infinitylock"
