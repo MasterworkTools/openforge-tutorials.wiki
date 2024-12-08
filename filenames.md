@@ -18,7 +18,7 @@ Examples:
 
 ## Shape
 
-Shape has a basic structure of {texture}+{options}
+Shape has a basic structure of {shape}+{options}
 
 Both texture and options can have more than one element which is comman separated.  Items in these lists go from more general to more specfic.  The +{options} section is optional.
 
