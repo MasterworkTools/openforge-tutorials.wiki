@@ -2,7 +2,7 @@
 
 ## What is OpenForge
 
-OpenForge is a modular gaming terrain system with sets ranging across various themes, these include, dungeons, caverns, towns, scatter terrain, minis, and more. Perfect for your Table Top Role Playing Games (TTRPG) needs. Some example games include, Dungeons & Dragons (D&D), Pathfinder, wargaming, Warammer, and more. OpenForge 2.0 is designed to be compatible with 28mm miniatures.
+OpenForge is a modular gaming terrain system with sets ranging across various themes, these include, dungeons, caverns, towns, scatter terrain, minis, and more. Perfect for your Table Top Role Playing Games (TTRPG) needs. Some example games include, Dungeons & Dragons (D&D), Pathfinder, wargaming, WarHammer, and more. OpenForge 2.0 is designed to be compatible with 28mm miniatures.
 
 ## How OpenForge Tiles work
 
@@ -22,6 +22,10 @@ There are a small number of exceptions to this (< 10).  100% of those exceptions
 ## How to get OpenForge tiles?
 
 The entire OpenForge collection with all the models released through 12/2023 can be bought on a single USB stick in the official online store,  [Masterwork Tools](https://masterwork-tools.com/shop). It’s $35 for about 1,400 unique designs (and ~12,000 stl files, almost 128 gigs). The USB stick will be updated at the end of each year. Furthermore, all designs remain available on [Patreon](https://www.patreon.com/masterworktools), [Thingiverse](https://www.thingiverse.com/devonjones/designs) and [MyMiniFactory](https://www.myminifactory.com/users/devonjones), but this is a nice convenience if you don’t want to spend all that time downloading files. Not every file is in each of these places (well, except the USB stick and the dropbox). Currently all releases will be made available through patreon, open for anyone not just paid supporters. In addition patrons (paid supporters) get access to [Dropbox](https://www.patreon.com/posts/openforge-32812777) where Devon shares every design, and even the blender and other files that are used when designing them. Although to get access to the blender files, you will have to ask Devon nicely, but won't worry, he is friendly and does not bite. The Dropbox is updated with every release and should contain the entire collection in a single location, including the files released in the current year not yet available on the USB.
+
+### The OpenForge Catalog
+
+In the darg ages, if you wanted to build something, you had to dig trough various places to hopefully find what you were looking for. Then the dropbox came to life, and you only had to search in one location, however this did not solve all problems. The biggest problem which remained what knowing where to begin looking. If you know what you wanted but not what it could be called or located finding pieces was difficult. A problem amplified the less experienced you were with OpenForge. To try and make discovering new tiles and finding the ones you are looking for easier, a new project is underway. The OpenForge catalog. A project intended to make tile discovery intuitive, and everything in OpenForge searchable. You will be able to search by various methods, e.g. connection type, walls, floors, dungeons stone, many more, and/or any combination thereof. The OpenForge catalog is currently hosted on a website, which can be found [here](https://staging.openforge.tools/) and is currently in alpha, which means that not all features are implemented and mistakes (bugs, for those familiar with the lingo) can be present, and if you discover one, you can report it [here](https://github.com/devonjones/openforge_catalog/issues). That being said, you can already start using it for looking up tiles from certain textures, e.g. dungeon stone and cut-stone, and others to be added soon. Perhaps more are already added by the time you are reading this. The catalog supports filtering the files based on tags, indicating certain properties of the models. For example, you can filter on all walls tiles using the OpenForge connection system, which support a secret door. A future feature which is currently being developed are called "blueprints". OpenForge tiles can consist of just 1 model, but more often then not, they consist of multiple models, more details on how this works further down. Finding which pieces go together can also be time consuming or difficult, the catalog will allow you to "build" your own tile. First you select a part from a multi part model, and then the catalog will show you all compatible parts, which you can pick from. Once the entire tile is assembled the tile(s) can be downloaded all at once. No more hunting for each individual part. Just a few examples of what is planned for the catalog. Much more is planned, but lets not give away all the secrets. If you have coding skills and willing to help out, the project is open source, just reach out to Devon on discord.
 
 ## OpenForge 2.0 sets
 
@@ -112,31 +116,31 @@ Examples:
 
 ### Supported connection systems
 
-Throughout the years many tile manufactures came to the scene, many with their own connection system. A few are Fat Dragon Games with Dragonlock, Printable Scenery with OpenLock, and DungeonWorks With Infinitylock. These different connection systems have been integrated into the OpenForge ecosystem. Some due to the manufacturer reaching out, and others due to the community asking for it. This means that if you already have some tiles using one of the supported connection systems you can print OpenForge tiles and connect them to your existing tiles. In addition, there are conversion clips available with a different connector at each end which can be used to connect two tiles with different connections.
+Throughout the years many tile manufactures came to the scene, many with their own connection system. A few are Fat Dragon Games with DragonLock, Printable Scenery with OpenLock, and DungeonWorks With InfinityLock. These different connection systems have been integrated into the OpenForge ecosystem. Some due to the manufacturer reaching out, and others due to the community asking for it. This means that if you already have some tiles using one of the supported connection systems you can print OpenForge tiles and connect them to your existing tiles. In addition, there are conversion clips available with a different connector at each end which can be used to connect two tiles with different connections.
 
 As of right now, OpenForge 2.0 supports the following connection systems:
 
-* Dragonlock
-* Openlock
+* DragonLock
+* OpenLock
 * Magnetic
 
 Some of these connection systems have variations, and magnetic can be combined with the other clip based connection systems.
 
 The list of variations and combinations are:
 
-* dragonlock
-* dragonlock,magnetic+flex
+* dragonLock
+* dragonLock,magnetic+flex
 * magnetic+flex
-* openlock
-* openlock,magnetic+flex
-* openlock+topless
-* openlock,magnetic+topless,flex
+* openLock
+* openLock,magnetic+flex
+* openLock+topless
+* openLock,magnetic+topless,flex
 
 There have been several revisions of the magnetic connection system, with support for different types of magnets, cylindrical or spherical, and separate bases for each. Eventually a base was designed which is compatible with both magnet shapes. These bases are called "flex" bases. These flex bases are now the standard and the older bases which only support a single magnet type are not deprecated. If you find one in the wild, please look for the flex variant.
 
 The topless bases have no overhangs, and therefore, no supports, which in turn means no sagging and less work after you print to get the tile ready.
 
-Currently the default connection system is topless openlock flex bases.
+Currently the default connection system is topless OpenLock flex bases.
 
 #### Magnets, how do they work?
 
@@ -159,19 +163,45 @@ OpenForge  2.0 supports a variety of clips. Each works slightly differently, but
 
 ### Different tile types
 
-As you might have already seen above, there is a "separate wall", and a "wall on tile" tile, lets discuss what is up with that. The entire discussion will boil down to "where is my wall compared to the floor". Unfortunately a more complex topic that any of us in the hobby would like. And to be honest, none of the various systems are perfect, each have their strengths and weaknesses. We will discuss each of them in more detail in their own section. Which one is best is mostly a preference thing, but can also be situational. It is even often recommended to combine multiple systems even in a single dungeon or room to get the best results.
+As you might have already seen above, there is a "separate wall", and a "wall on tile" tile, besides those two types, there are a few more, so lets discuss what is up with that. The entire discussion will boil down to "where is my wall compared to the floor". Unfortunately a more complex topic that any of us in the hobby would like. And to be honest, none of the various systems are perfect, each have their strengths and weaknesses. We will discuss each of them in more detail in their own section. Which one is "best" is mostly a preference thing, but can also be situational. When you have control over the terrain layout, you can design the layout to workaround the weaknesses of the chosen system. However, when the maps are pre-made, e.g. when using a pre-made adventure, you either have to change the layout to fit the system, or combine multiple systems to remain as faithful to the original as possible. And more often than not, even when using multiple systems, (small) alterations might still be needed.
 
-#### Wall on Tile (WoT)
+Most Table Top Role Playing Games (TTRPG) use a 1-inch grid for their maps. As such, most terrain is designed to work with the 1-inch grid, OpenForge included. The most common tile size is the 2x2 inch tile, but other sizes are used too. To ensure the 1-inch grid remains intact, tiles are often whole number multiples, e.g. no 0.5 inch tiles, but this is not always the case as we will see with Separate Wall style tiles.
 
-This style of tile is the more common approach outside OpenForge with various other terrain system using it, e.g. Dwarven Forge, Fat Dragon Games, and more. With WoT, both the floor and the wall(s) share the same base piece. And will create a single tile once assembled. There is also a method for creating modular WoT tiles, where the floor and wall can be separated, if needed, but we will discuss this when discussing S2W. You will loose a bit of floor space where the walls are, not all (grid) spaces on the tiles are a full inch, which means less room for your minis, this is the main disadvantage of this style tile. But the main advantage, is that the tile is self contained. There are no separate wall pieces needed to create walls, doors, etc. There are also different shapes than then 2x2 inch tile, but their dimensions are whole number multiple of the 1 inch. A fancy was of saying, no fractional stuff. Therefore, all tiles follow the 1 inch grid, so you don't need additional space in between floor tiles to accommodate the walls. Why this is a nice benefit will become clear when discussing Separate wall.
+#### Example Map
+
+To illustrate the differences between the different systems we will use an example map designed to showcase the strengths and weaknesses of the various systems. The map consists of four areas, a hallway A, and three rooms B,C, and, D. Please be aware that when recreating the map with the various systems, we will limit ourselves to only using tiles from that system. A better alternative might be available in another system, but that defeats the point. We want to show where a system shines and where it falls short. If you notice such an improvement, bonus points for you! We, however, do not have a bonus shop, Sorry! But you can use the idea when making your own terrain!
+![Example map](Example-map.png)
 
 #### Separate wall (SW)
 
-With SW, the walls and the floor pieces are separate pieces and are attached to their own bases. To create rooms, you combine the wall and floor pieces. This means the entire floor tile can be used for minis. However as the walls are now separate, and we do not possess shadow magic, they do take up space outside of the floor tiles. A blessing and a curse. The space taken up by the walls has to be taken into account when creating the layout of your terrain. The walls are 0.5 inches, and floor tiles are on a 1 inch grid. So having walls in between rooms will mess up the 1 inch grid. You can (or have to) compensate for the offset created by the walls, but this can result in a lot of bloat (creating extra spaces) in your terrain. A phenomenon Mr. Turtle likes to call "offset hell".
+With SW, the walls and the floor pieces are separate pieces and are attached to their own bases. To create rooms, you combine the separate wall and floor pieces. This means the entire floor tile can be used for minis. However as the walls are now separate, and we do not possess shadow magic, they do take up space outside of the floor tiles. A blessing and a curse. The space taken up by the walls has to be taken into account when creating the layout of your terrain. The walls are 0.5 inches, and floor tiles are on a 1 inch grid. So having walls in between rooms will mess up the 1 inch grid. You can (or have to) compensate for the offset created by the walls, but this can result in a lot of bloat (creating extra spaces) in your terrain. A phenomenon Mr. Turtle likes to call "offset hell". One not often considered drawback of SW, are the connections. The walls are relatively narrow, and depending on which connection system you use, magnets, clips, or both, and base variant you use tiles can only be connected to one side of the wall. There are solutions to the problem, for example, there are bases which have clip connections offset from each other allowing you to connect to them from both sides. Or bases which support a "through" connection, where a special extra long clip is used to connect the two floor tiles on either side to each other with the wall in between. How to connect tiles to each other is a topic deserving of its own section.
+
+They say a picture is worth a thousand words, so lets up the word count of the wiki by looking at an example. The example includes three 2x2 floor tiles, and walls on the back two sides. If we put them on all 4 sides it would be difficult to see the floor. The gird is 1 inch, as each floor tiles is 2 inches wide in each direction. In addition, perhaps a bit more difficult to see, each wall is half a grid square deep, so 0.5 inch. Each space on the floor tiles is a full inch, unlike with some other systems, so every floor space can be used for minis.
+![TerrainTinkerSeparateWall](SeparateWallTinyExample.png)
+
+##### Example map Separate Wall
+
+Before we begin, a challenge for the experts, please check if the map is correct with regards to the connection systems, e.g. bases with magnets, bases with clips, and bases with both. How would you connect the rooms together? You might notice that the top of the map contains gaps, while the bottom does not. The top approach is easier, while the bottom might look better. What you prefer, is up to you but now you know. let's discuss the map. The strength of the system is that all tiles in the example map are also full tiles in this map, in other words every tile is playable. There are three drawbacks, fist, the map is larger then the original. Take for example hallway A, in the example it takes up 2 spaces, in contrast to this map, where it will take up 3 spaces on the table, as each wall takes 0.5 inches of space. The same goes for all the other walls, they increase the total footprint of the map. The other drawback is that between room C and D, there is now a wall, which takes up 0.5 inches of space, so the rooms are physically further apart from each other. In our example this might not seem like a big deal, but this added distance has implications on other room and areas of a bigger map. The third drawback, the special consideration has to be given on how to connect the various rooms and hallway to each other. You might need to compromise and use special clips, or bases to achieve these connections. Or not connect them at all and just place the individual rooms next to each other.
+
+![TerrainTinkerSeparateWall](ExampleMapSW.png)
+
+#### Wall on Tile (WoT)
+
+This style of tile is the more common approach outside OpenForge with various other terrain system using it, e.g. Dwarven Forge, Fat Dragon Games, and more. With WoT, both the floor and the wall(s) share the same base piece. And will create a single tile once assembled. There is also a method for creating modular WoT tiles, where the floor and wall can be separated, if needed, but we will discuss this when discussing S2W. You will loose a bit of floor space where the walls are, not all (grid) spaces on the tiles are a full inch, which means less room for your minis, this is the main disadvantage of this style tile. But the main advantage, is that the tile is self contained. There are no separate wall pieces needed to create walls, doors, etc. There are also different shapes than then 2x2 inch tile, but their dimensions are whole number multiple of the 1 inch. A fancy way of saying, no fractional stuff. Therefore, all tiles follow the 1 inch grid, so you don't need additional space in between floor tiles to accommodate the walls.
+
+The same setup as with SW is visualized with WoT. Three floor tiles, and walls on the back side. In contrast with SW, only 3 out of the 8 floor spaces are full grid squares. Most of them have been reduced in size to accommodate  the walls. One of them is even a quarter of the normal size. These smaller grid spaces cannot really be used for minis without spilling over into neighboring squares. But this more cramped setup does have a major benefit, the entire 2x2 tile fits into a 2x2 space.
+![TerrainTinkerWallOnTile](WallOnTileTinyExample.png)
+
+##### Example map Wall on Tile
+
+Lets take a look at the example map when build with the WoT system. Lets start with hallway A. In the drawing, the hallway was two tiles wide, however now it is only one tile wide. The reason for this is that the walls share the same footprint as the floors, therefore, we lose half of the floor space to walls. A similar story can be seen with room B and C, along the walls a lot of partial grid spaces are visible, not enough to space a mini on. Only about 33% of the spaces on the example map are full grid spaces. The main drawback of the system. Rooms C and D are next to each other without any additional (filler) space between them. In addition, the footprint of the map is exactly the same as the example map, as the tiles are self contained. Both strengths of the system.
+![TerrainTinkerWallOnTile](ExampleMapWoT.png)
 
 #### Separate Wall to Wall On Tile (S2W)
 
-Let us speed run the "why, what, and how" of the S2W system. You either have the option of glueing the wall to the same base piece as the floor, fixating them together but having them self contained, or glueing the wall to a separate base piece and having them detachable but not self contained, but not both modular and self contained. In addition, the wall thickness differed between the two styles. Then the question arose can we fuse the best parts? And can the walls be the same thickness? Yes, Yes to both! Having the walls contained in space taken up by the floor tile (WoT), and having the walls detachable (SW). As for the thickness, SW thickness is used, which is 0.5 inch. The SW walls are a bit thicker then the old WoT walls, but not much, about 1-2 mm. Having the same wall pieces for both systems, reduces the work needed to extend OpenForge, as it cuts the effort to make new walls in half, and it reduces the risk of printing the wrong pieces (different thickness). The S2W system was introduced in 2024 and if you joined OpenForge from 2025 onwards S2W will be the defacto standard on how to make WoT tiles. However, if you have previously printed WoT tiles, or use older releases please be aware of the (possible) difference in wall thickness. All OpenForge 2.0 is backwards compatible, and old WoT can be used interchangeably with the new S2W tiles. Talking about fully assembled tiles of course, not individual printed parts. The thickness difference might not even be noticeable during play and only be noticeable up if you have a good eye for detail, or loop at them up close and side by side.
+Let us speed run the "why, what, and how" of the S2W system. A quite genius system once you get the hang of it. The S2W system is a successor of the old WoT system. They both create self contained WoT style tiles, but the S2W system has some additional benefits  over the old WoT system.
+
+ You either have the option of glueing the wall to the same base piece as the floor, fixating them together but having them self contained, or glueing the wall to a separate base piece and having them detachable but not self contained, but not both modular and self contained. In addition, the wall thickness differed between the two styles. Then the question arose can we fuse the best parts? And can the walls be the same thickness? Yes, Yes to both! Having the walls contained in space taken up by the floor tile (WoT), and having the walls detachable (SW). As for the thickness, SW thickness is used, which is 0.5 inch. The SW walls are a bit thicker then the old WoT walls, but not much, about 1-2 mm. Having the same wall pieces for both systems, reduces the work needed to extend OpenForge, as it cuts the effort to make new walls in half, and it reduces the risk of printing the wrong pieces (different thickness). The S2W system was introduced in 2024 and if you joined OpenForge from 2025 onwards S2W will be the defacto standard on how to make WoT tiles. However, if you have previously printed WoT tiles, or use older releases please be aware of the (possible) difference in wall thickness. All OpenForge 2.0 is backwards compatible, and old WoT can be used interchangeably with the new S2W tiles. Talking about fully assembled tiles of course, not individual printed parts. The thickness difference might not even be noticeable during play and only be noticeable up if you have a good eye for detail, or loop at them up close and side by side.
 
 #### S system
 
@@ -180,13 +210,20 @@ The S system takes the idea of Separate wall, which is having the walls separate
 
 #### Dungeon sticks
 
-If you are into organic shapes, or dislike the rectilinear grid, dungeon stick are for you! Dungeons sticks can be placed on the table, a printed surface, with or without grid. The pieces are connected together with a hinge like system. Full transparency, there are not _that_ many OpenForge Dungeon stick pieces, but there are a lot of Openforge compatible, or non-OpenForge dungeon sticks. You can search Thingiverse for EC3D and dungeonsticks.
+If you are into organic shapes, or dislike the rectilinear grid, dungeon stick are for you! Dungeons sticks can be placed on the table, a printed surface, with or without grid. The pieces are connected together with a hinge like system. Full transparency, there are not _that_ many OpenForge Dungeon stick pieces, but there are a lot of OpenForge compatible, or non-OpenForge dungeon sticks. You can search Thingiverse for EC3D and DungeonSticks. As Dungeon sticks are well suited for organic shapes, using them to recreate the map, which is rectilinear, will do them a disservice. As such, a different example is shown of a cave system which organic shapes.
 ![DungeonStick](DungeonStick.jpg)
+![DungeonStick](DungeonStick_DungeonMaestro.jpg)
 
 #### What system to use?
 
 We can have a long discussion about this, and perhaps a wiki is not the best place, hard to argue with static text. If you do want to have an interactive discussion on the topic, or have more questions, please join the OpenForge Discord linked below.
 To keep it short, use what ever you prefer, or what ever compromise you can live with. Generally it is recommended to use WoT for interior walls, i.e. walls which are in-between rooms, and use SW for external walls, i.e. wall which have nothing at the other side, or hallways as it gives more space for minis in tight corridors.
+
+##### Mixed system example map
+
+Here you will find an example of how to create the example map using mixed systems.
+
+### How to connect tiles together
 
 ## Useful links
 
@@ -196,6 +233,10 @@ To keep it short, use what ever you prefer, or what ever compromise you can live
 * [OpenForge 2.0 (Masterwork Tools) Patreon](https://www.patreon.com/masterworktools)
 * [OpenForge Licensing Info](https://github.com/devonjones/openforge-tutorials/blob/master/How%20Do%20OpenForge%20Licenses%20Work.pdf)
 * [OpenForge Tile Tree](https://drive.google.com/file/d/1Amory3eH7ubFf551PzVXWbQ_nFeCyyr5/view)
+
+## Special Thanks
+
+* [Terrain tinker](https://www.terraintinker.com/) for allowing us to use their tool to build visualization and floor layouts
 
 ## Good to knows
 
@@ -208,7 +249,7 @@ In the past, OpenForge tiles where scaled such that they were compatible with a 
 ## different types of wall systems
 
 <https://discord.com/channels/806251193473957958/806260649038577705/1297442612571144237>
-There are four (maybe more) ways to do walls with openforge. The first is the wall on tile (WoT), where the walls are placed on the tiles meaning you sacrifice internal room space to combat “bloat”. The second one is separate wall (SW) where you please the walls on the outside of the tiles, meaning you get the full floor space but the dungeon will be a little bloated and can cause alignment issues as these separate walls are 0.5 inch wide where a normal tile is 1 inch. The  you have the S system, there the walls are located centered in a 1 inch wide tile. Meaning you get full floor space, no alignment issues, but significantly more bloat, lastly you have dungeon sticks, where the floors don’t exist and the walls are connected by hinge pieces perfect for organic non-rectilinear play like in caves.
+There are four (maybe more) ways to do walls with OpenForge. The first is the wall on tile (WoT), where the walls are placed on the tiles meaning you sacrifice internal room space to combat “bloat”. The second one is separate wall (SW) where you please the walls on the outside of the tiles, meaning you get the full floor space but the dungeon will be a little bloated and can cause alignment issues as these separate walls are 0.5 inch wide where a normal tile is 1 inch. The  you have the S system, there the walls are located centered in a 1 inch wide tile. Meaning you get full floor space, no alignment issues, but significantly more bloat, lastly you have dungeon sticks, where the floors don’t exist and the walls are connected by hinge pieces perfect for organic non-rectilinear play like in caves.
 
 Each wall system has advantages and disadvantages.
 And of course you can combine separate wall, wall on tile, a system with ease. Not limited to one system per dungeon. You can even combine it with dungeon sticks but don’t know if there are “conversion connections”
