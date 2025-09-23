@@ -394,7 +394,7 @@ Ruined stone is a varation of rough stone, where the pieces are not entirely com
 
 #### Navigation
 
-[index](index.md)
+[index](index)
 
 ## Useful links
 
